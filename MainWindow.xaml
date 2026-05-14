@@ -1,0 +1,99 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="550" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Управление цветом"
+                       HorizontalAlignment="Center"
+                       FontSize="30"
+                       FontWeight="Bold"/>
+        </StackPanel>
+
+        <UniformGrid Grid.Row="1" Columns="3" Rows="2">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Rectangle x:Name="React1" Width="180" Height="80"
+                           Stroke="Red" StrokeThickness="3" Fill="Black"
+                           MouseDown="Element_Click"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Rectangle x:Name="Square1" Width="80" Height="80"
+                           Stroke="Red" StrokeThickness="3" Fill="Black"
+                           MouseDown="Element_Click"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Ellipse x:Name="Ellipse1" Width="180" Height="80"
+                         Stroke="Red" StrokeThickness="3" Fill="Black"
+                         MouseDown="Element_Click"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Ellipse x:Name="Circle1" Width="80" Height="80"
+                         Stroke="Red" StrokeThickness="3" Fill="Black"
+                         MouseDown="Element_Click"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border x:Name="RoundRect" Width="180" Height="80"
+                        BorderBrush="Red" BorderThickness="3" Background="Black"
+                        MouseDown="Element_Click"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border x:Name="RoundSquare" Width="80" Height="80"
+                        BorderBrush="Red" BorderThickness="3" Background="Black"
+                        MouseDown="Element_Click"/>
+            </StackPanel>
+        </UniformGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <TextBlock Text="Толщина контура: " VerticalAlignment="Center" FontSize="16"/>
+            <Button Content="-" Width="30" Height="30" Click="Stroke_Decrease" Margin="5"/>
+            <TextBlock x:Name="StrokeText" Text="3" VerticalAlignment="Center" Margin="10,0" FontWeight="Bold" FontSize="18"/>
+            <Button Content="+" Width="30" Height="30" Click="Stroke_Increase" Margin="5"/>
+        </StackPanel>
+
+        <WrapPanel Grid.Row="3" HorizontalAlignment="Center">
+            <Button Background="DarkBlue" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Gray" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Red" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Purple" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="PaleGoldenrod" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Orange" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Coral" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Aqua" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+            <Button Background="Yellow" Width="40" Height="40" Margin="5"
+                    PreviewMouseLeftButtonDown="Color_Left"
+                    PreviewMouseRightButtonDown="Color_Right"/>
+        </WrapPanel>
+    </Grid>
+</Window>
